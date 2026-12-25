@@ -1,0 +1,23 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python / build leftovers
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
